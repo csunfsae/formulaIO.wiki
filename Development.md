@@ -44,4 +44,4 @@ Web API Server Host: `api.localhost`
 
 Grafana Host: `localhost`
 
-PostgreSql Host: `Localhost:5432`
+PostgreSql Host: `localhost:5432`
