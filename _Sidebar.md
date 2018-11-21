@@ -1,3 +1,1 @@
-* Test 1
-* Test 1
-* Test 1
+[Home](/home)
